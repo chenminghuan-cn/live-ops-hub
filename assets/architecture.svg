@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="606" viewBox="0 0 1200 606" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<defs>
+  <linearGradient id="hd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#312E81"/><stop offset="1" stop-color="#4F46E5"/></linearGradient>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E1B4B" flood-opacity="0.10"/></filter>
+</defs>
+<rect width="1200" height="606" rx="18" fill="#F8FAFC"/>
+<rect width="1200" height="78" rx="18" fill="url(#hd)"/><rect y="60" width="1200" height="18" fill="url(#hd)"/>
+<text x="36" y="45" font-size="24" font-weight="700" fill="#fff">直播中台</text>
+<text x="150" y="45" font-size="14" fill="#C7D2FE">产品架构</text>
+<g filter="url(#sh)"><rect x="36" y="108" width="1128" height="92" rx="14" fill="#fff"/></g>
+<rect x="36" y="108" width="120" height="92" rx="14" fill="#FEF5E3"/><rect x="142" y="108" width="14" height="92" fill="#FEF5E3"/>
+<rect x="36" y="122" width="4" height="64" rx="2" fill="#F59E0B"/>
+<text x="98.0" y="159.5" font-size="15" font-weight="700" fill="#92400E" text-anchor="middle">使用者</text>
+<rect x="172.0" y="122" width="235.0" height="64" rx="10" fill="#FEF5E3" stroke="#F59E0B" stroke-opacity="0.35"/>
+<text x="289.5" y="149" font-size="15" font-weight="600" fill="#92400E" text-anchor="middle">主播 / 场控</text>
+<text x="289.5" y="170" font-size="12" fill="#64748B" text-anchor="middle">看评论、热词</text>
+<rect x="419.0" y="122" width="235.0" height="64" rx="10" fill="#FEF5E3" stroke="#F59E0B" stroke-opacity="0.35"/>
+<text x="536.5" y="149" font-size="15" font-weight="600" fill="#92400E" text-anchor="middle">直播运营</text>
+<text x="536.5" y="170" font-size="12" fill="#64748B" text-anchor="middle">盯数据、做场记、复盘</text>
+<rect x="666.0" y="122" width="235.0" height="64" rx="10" fill="#FEF5E3" stroke="#F59E0B" stroke-opacity="0.35"/>
+<text x="783.5" y="149" font-size="15" font-weight="600" fill="#92400E" text-anchor="middle">优化师</text>
+<text x="783.5" y="170" font-size="12" fill="#64748B" text-anchor="middle">看投流效果、调计划</text>
+<rect x="913.0" y="122" width="235.0" height="64" rx="10" fill="#FEF5E3" stroke="#F59E0B" stroke-opacity="0.35"/>
+<text x="1030.5" y="149" font-size="15" font-weight="600" fill="#92400E" text-anchor="middle">负责人</text>
+<text x="1030.5" y="170" font-size="12" fill="#64748B" text-anchor="middle">看排行</text>
+<g filter="url(#sh)"><rect x="36" y="234" width="1128" height="92" rx="14" fill="#fff"/></g>
+<rect x="36" y="234" width="120" height="92" rx="14" fill="#FDECF5"/><rect x="142" y="234" width="14" height="92" fill="#FDECF5"/>
+<rect x="36" y="248" width="4" height="64" rx="2" fill="#EC4899"/>
+<text x="98.0" y="285.5" font-size="15" font-weight="700" fill="#9D174D" text-anchor="middle">场景</text>
+<rect x="172.0" y="248" width="317.3333333333333" height="64" rx="10" fill="#FDECF5" stroke="#EC4899" stroke-opacity="0.35"/>
+<text x="330.66666666666663" y="275" font-size="15" font-weight="600" fill="#9D174D" text-anchor="middle">开播前</text>
+<text x="330.66666666666663" y="296" font-size="12" fill="#64748B" text-anchor="middle">建计划、看历史场次</text>
+<rect x="501.3333333333333" y="248" width="317.3333333333333" height="64" rx="10" fill="#FDECF5" stroke="#EC4899" stroke-opacity="0.35"/>
+<text x="660.0" y="275" font-size="15" font-weight="600" fill="#9D174D" text-anchor="middle">直播中</text>
+<text x="660.0" y="296" font-size="12" fill="#64748B" text-anchor="middle">实时大屏 · 流量诊断</text>
+<rect x="830.6666666666666" y="248" width="317.3333333333333" height="64" rx="10" fill="#FDECF5" stroke="#EC4899" stroke-opacity="0.35"/>
+<text x="989.3333333333333" y="275" font-size="15" font-weight="600" fill="#9D174D" text-anchor="middle">下播后</text>
+<text x="989.3333333333333" y="296" font-size="12" fill="#64748B" text-anchor="middle">复盘 · 排行</text>
+<g filter="url(#sh)"><rect x="36" y="360" width="1128" height="92" rx="14" fill="#fff"/></g>
+<rect x="36" y="360" width="120" height="92" rx="14" fill="#F2ECFE"/><rect x="142" y="360" width="14" height="92" fill="#F2ECFE"/>
+<rect x="36" y="374" width="4" height="64" rx="2" fill="#8B5CF6"/>
+<text x="98.0" y="411.5" font-size="15" font-weight="700" fill="#5B21B6" text-anchor="middle">指标</text>
+<rect x="172.0" y="374" width="317.3333333333333" height="64" rx="10" fill="#F2ECFE" stroke="#8B5CF6" stroke-opacity="0.35"/>
+<text x="330.66666666666663" y="401" font-size="15" font-weight="600" fill="#5B21B6" text-anchor="middle">前端指标</text>
+<text x="330.66666666666663" y="422" font-size="12" fill="#64748B" text-anchor="middle">在线 · 入场 · 评论 · 关注 · 打赏</text>
+<rect x="501.3333333333333" y="374" width="317.3333333333333" height="64" rx="10" fill="#F2ECFE" stroke="#8B5CF6" stroke-opacity="0.35"/>
+<text x="660.0" y="401" font-size="15" font-weight="600" fill="#5B21B6" text-anchor="middle">投流指标</text>
+<text x="660.0" y="422" font-size="12" fill="#64748B" text-anchor="middle">消耗 · 曝光 · 组件点击</text>
+<rect x="830.6666666666666" y="374" width="317.3333333333333" height="64" rx="10" fill="#F2ECFE" stroke="#8B5CF6" stroke-opacity="0.35"/>
+<text x="989.3333333333333" y="401" font-size="15" font-weight="600" fill="#5B21B6" text-anchor="middle">后端指标</text>
+<text x="989.3333333333333" y="422" font-size="12" fill="#64748B" text-anchor="middle">激活 · 注册 · 付费 · ROI</text>
+<g filter="url(#sh)"><rect x="36" y="486" width="1128" height="92" rx="14" fill="#fff"/></g>
+<rect x="36" y="486" width="120" height="92" rx="14" fill="#E7F8F1"/><rect x="142" y="486" width="14" height="92" fill="#E7F8F1"/>
+<rect x="36" y="500" width="4" height="64" rx="2" fill="#10B981"/>
+<text x="98.0" y="537.5" font-size="15" font-weight="700" fill="#065F46" text-anchor="middle">数据来源</text>
+<rect x="172.0" y="500" width="317.3333333333333" height="64" rx="10" fill="#E7F8F1" stroke="#10B981" stroke-opacity="0.35"/>
+<text x="330.66666666666663" y="527" font-size="15" font-weight="600" fill="#065F46" text-anchor="middle">直播平台</text>
+<text x="330.66666666666663" y="548" font-size="12" fill="#64748B" text-anchor="middle">直播间实时数据和评论</text>
+<rect x="501.3333333333333" y="500" width="317.3333333333333" height="64" rx="10" fill="#E7F8F1" stroke="#10B981" stroke-opacity="0.35"/>
+<text x="660.0" y="527" font-size="15" font-weight="600" fill="#065F46" text-anchor="middle">投放平台</text>
+<text x="660.0" y="548" font-size="12" fill="#64748B" text-anchor="middle">计划和消耗</text>
+<rect x="830.6666666666666" y="500" width="317.3333333333333" height="64" rx="10" fill="#E7F8F1" stroke="#10B981" stroke-opacity="0.35"/>
+<text x="989.3333333333333" y="527" font-size="15" font-weight="600" fill="#065F46" text-anchor="middle">归因系统</text>
+<text x="989.3333333333333" y="548" font-size="12" fill="#64748B" text-anchor="middle">激活、付费归到直播间</text>
+<path d="M660.0,205 L660.0,222" stroke="#94A3B8" stroke-width="2"/><path d="M654.0,220 L660.0,229 L666.0,220" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M660.0,331 L660.0,348" stroke="#94A3B8" stroke-width="2"/><path d="M654.0,346 L660.0,355 L666.0,346" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M660.0,457 L660.0,474" stroke="#94A3B8" stroke-width="2"/><path d="M654.0,472 L660.0,481 L666.0,472" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linejoin="round"/>
+</svg>

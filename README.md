@@ -12,11 +12,11 @@
 
 ## 功能地图
 
-<img src="assets/features.svg" alt="功能地图" width="100%">
+<img src="assets/features.png" alt="功能地图" width="100%">
 
 ## 产品架构
 
-<img src="assets/architecture.svg" alt="产品架构" width="100%">
+<img src="assets/architecture.png" alt="产品架构" width="100%">
 
 登录和权限由[多租户业务平台](https://github.com/chenminghuan-cn/multi-tenant-platform)统一管理，直播的数据也同步到了 [BI 系统](https://github.com/chenminghuan-cn/bi-platform)。
 
